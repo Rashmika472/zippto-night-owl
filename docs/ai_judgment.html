@@ -1,0 +1,8 @@
+<p><b>Where AI helped:</b> Claude (an AI assistant) profiled the raw files, wrote the SQL, experiment analysis, dashboard and first drafts of this report and the memo.</p>
+<p><b>How it was checked:</b> all 12 answers were re-derived in separate pandas code; cleaning counts reconcile from 340,249 to 316,981; the dashboard was run and its filters tested.</p>
+<p><b>My own check:</b> on the live dashboard I filtered Hour band to 00-04 night. It showed margin per order Rs -21.52, AOV Rs 475, on-time 80.3% and repeat rate 85.7%, which match answers 6, 4, 5 and 8 after rounding. The dashboard uses the same pipeline output, so this confirms consistency, not the definitions.</p>
+<p><b>Limit of these checks:</b> the pandas re-derivation was also written by the AI and uses the same definitions, so it catches coding errors but not a wrong reading of the brief.</p>
+<p><b>Where AI was wrong:</b></p><ul>
+<li>A first duplicate count had no GROUP BY and reported 340,248 extra rows out of 340,249. The result was obviously impossible and was replaced.</li>
+<li>A check of badly spelled city rows returned 315,584 because its condition also flagged correct capitalised names. The right count is 102,359.</li>
+<li>Following the README ("linked by order_id"), a first join matched 0 of the refunds. Looking at raw rows showed the refund ids carry a -R suffix.</li></ul>

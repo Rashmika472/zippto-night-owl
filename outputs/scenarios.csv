@@ -1,0 +1,13 @@
+city,night_stores,orders_per_store_night_if_all_demand_kept,var_cm_with_fee,breakeven_orders_per_store_night,cm_per_order,min_demand_retention_to_breakeven_pct
+Bengaluru,4,42.6,61.83,37.2,7.9,87.2
+Bengaluru,3,56.9,61.83,37.2,21.38,65.4
+Bengaluru,2,85.3,61.83,37.2,34.86,43.6
+Gurugram,4,21.1,61.08,37.7,-47.92,100.0
+Gurugram,3,28.1,61.08,37.7,-20.67,100.0
+Gurugram,2,42.2,61.08,37.7,6.58,89.2
+Hyderabad,4,21.5,63.28,36.3,-43.85,100.0
+Hyderabad,3,28.6,63.28,36.3,-17.06,100.0
+Hyderabad,2,42.9,63.28,36.3,9.72,84.6
+Mumbai,4,36.7,61.93,37.1,-0.74,100.0
+Mumbai,3,48.9,61.93,37.1,14.93,75.9
+Mumbai,2,73.4,61.93,37.1,30.6,50.6

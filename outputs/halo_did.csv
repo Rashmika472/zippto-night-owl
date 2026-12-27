@@ -1,0 +1,5 @@
+group,users,did_day_orders,ci_low,ci_high
+Any night order,8968,-0.053,-0.114,0.008
+1 night order,1281,0.048,-0.096,0.192
+2-3 night orders,4116,-0.07,-0.154,0.015
+4 or more night orders,3571,-0.07,-0.161,0.021

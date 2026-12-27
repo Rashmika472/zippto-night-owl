@@ -1,0 +1,16 @@
+city,demand_drop_pct,breakeven_fee,breakeven_fee_with_refunds
+Bengaluru,0,17.1,30.8
+Gurugram,0,72.92,86.65
+Hyderabad,0,68.85,78.75
+Mumbai,0,25.74,39.26
+All cities,0,38.48,51.46
+Bengaluru,10,23.1,36.8
+Gurugram,10,85.03,98.77
+Hyderabad,10,80.75,90.65
+Mumbai,10,32.7,46.22
+All cities,10,46.86,59.84
+Bengaluru,20,30.59,44.29
+Gurugram,20,100.17,113.9
+Hyderabad,20,95.63,105.53
+Mumbai,20,41.41,54.92
+All cities,20,57.34,70.32

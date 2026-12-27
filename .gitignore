@@ -1,0 +1,4 @@
+data/*.csv
+!data/cost_rider_by_hour.csv
+outputs/*.duckdb
+__pycache__/

@@ -1,0 +1,4 @@
+method,holdout_mape_pct
+seasonal_naive_week,3.9121208305246236
+recent_level_x_weekday,3.2397103637037135
+trend_x_weekday,3.370675342503161
