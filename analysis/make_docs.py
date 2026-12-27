@@ -13,7 +13,7 @@ h3{font-size:11.5pt;color:#0b2545;margin:14px 0 6px;break-after:avoid}table{bord
 th{background:#0b2545;color:#fff;text-align:left;padding:5px 7px}td{border-bottom:1px solid #9aa5b1;padding:4px 7px}tr{break-inside:avoid}tr:nth-child(even) td{background:#eef2f7}
 pre{background:#f1f3f5;border-left:3px solid #0b2545;padding:6px 8px;font-size:8.5pt;white-space:pre-wrap;break-inside:avoid;margin:3px 0 10px}
 .cards{display:flex;gap:10px;margin:14px 0}.card{flex:1;border:1.5px solid #0b2545;border-radius:6px;padding:9px 10px}.card b{display:block;font-size:18pt;color:#0b2545}.card span{font-size:9.5pt}
-.page{break-before:page}.qa td:nth-child(2){width:27%}code{font-size:7.5pt;white-space:pre-wrap;display:block}img{width:100%;break-inside:avoid}ul{margin:6px 0;padding-left:20px}p{margin:6px 0}</style>"""
+.page{break-before:page}.memo{line-height:1.38}.memo h2{margin:11px 0 6px}.memo p{margin:4px 0}.memo ul{margin:4px 0}.memo table{margin:4px 0 6px}.qa td:nth-child(2){width:27%}code{font-size:7.5pt;white-space:pre-wrap;display:block}img{width:100%;break-inside:avoid}ul{margin:6px 0;padding-left:20px}p{margin:6px 0}</style>"""
 
 def chart(kind):
     fig, ax = plt.subplots(figsize=(8, 2.9), dpi=200)
@@ -110,7 +110,7 @@ summary_answers = "<table class='qa'><tr><th>#</th><th>Answer</th><th>Query</th>
   f"<tr><td>{i}</td><td>{a}</td><td><code>{html.escape(q)}</code></td></tr>" for i,(a,q) in enumerate(zip(answers, queries()),1)) + "</table>"
 cards = "".join(f"<div class='card'><b>{v}</b><span>{t}</span></div>" for v,t in [("Rs -21.52","margin per night order"),("Rs +97.17","margin per day order"),("+14.9%","8-week lift from free delivery"),("0%","lift by week 8 (CI -7 to +7)")])
 shot = f"<img style='border:1px solid #999' src='data:image/png;base64,{base64.b64encode((ROOT/'docs/dashboard.png').read_bytes()).decode()}'>"
-report = f"""<h1>Zippto Night Owl: are late-night orders making or losing money?</h1>
+report = f"""<div class="memo">{memo}</div><h1 class="page">Zippto Night Owl: are late-night orders making or losing money?</h1>
 <p style="font-size:12.5pt"><b>Losing money today.</b> Each night order earns money after rider and packaging, but night store cost turns it negative. Free delivery made this worse, and its effect did not last.</p>
 {LINKS}
 <div class="cards">{cards}</div>
